@@ -1,0 +1,9 @@
+[project]
+name = "polymarket-agenten"
+version = "0.1.0"
+description = "Forschung: Polymarket-Bots rekonstruieren und Fehlbewertungen finden (nur Papier)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

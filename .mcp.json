@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "botxray": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["vendor/bot-x-ray/scripts/mcp.js"],
+      "env": { "BOTXRAY_DATA": "data/botxray" }
+    }
+  }
+}
