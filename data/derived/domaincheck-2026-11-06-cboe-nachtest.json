@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-06",
+  "probes": [
+    {
+      "domain": "cdn.cboe.com",
+      "url": "https://cdn.cboe.com/api/global/delayed_quotes/options/IBIT.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 1397520,
+      "body_head": "{\"timestamp\": \"2026-11-06 15:38:07\", \"data\": {\"options\": [{\"option\": \"B1BIT261113C00040000\", \"bid\": 0.0, \"bid_size\": 0.0, \"ask\": 0.0, \"ask_size\": 0.0, \"iv\": 0.0",
+      "seconds": 1.18,
+      "purpose": "CBOE Optionen (15 min verzögert)"
+    }
+  ]
+}

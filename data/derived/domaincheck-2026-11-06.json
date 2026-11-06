@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-06",
+  "probes": [
+    {
+      "domain": "data-api.polymarket.com",
+      "url": "https://data-api.polymarket.com/v1/leaderboard?category=CRYPTO&timePeriod=MONTH&orderBy=PNL&limit=1",
+      "status": 410,
+      "content_type": "application/json",
+      "bytes": 159,
+      "body_head": "{\"error\":\"Data API v1 has been retired\",\"migration\":\"https://data-api.polymarket.com/v2/\",\"docs\":\"https://docs.polymarket.com/api-reference/data-api/overview\"}",
+      "seconds": 0.36,
+      "purpose": "Leaderboard"
+    },
+    {
+      "domain": "gamma-api.polymarket.com",
+      "url": "https://gamma-api.polymarket.com/markets?limit=1",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 6217,
+      "body_head": "[{\"id\":\"559651\",\"question\":\"Xi Jinping out before 2027?\",\"conditionId\":\"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\"slug\":\"xi-jinping-o",
+      "seconds": 0.39,
+      "purpose": "Märkte"
+    },
+    {
+      "domain": "clob.polymarket.com",
+      "url": "https://clob.polymarket.com/time",
+      "status": 200,
+      "content_type": "text/plain; charset=UTF-8",
+      "bytes": 10,
+      "body_head": "1793979219",
+      "seconds": 0.49,
+      "purpose": "Orderbuch-Host (Zeit-Endpunkt)"
+    },
+    {
+      "domain": "data-api.binance.vision",
+      "url": "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
+      "status": 200,
+      "content_type": "application/json;charset=UTF-8",
+      "bytes": 45,
+      "body_head": "{\"symbol\":\"BTCUSDT\",\"price\":\"75472.71000000\"}",
+      "seconds": 0.96,
+      "purpose": "Binance-Spiegel Spot"
+    },
+    {
+      "domain": "api.binance.com",
+      "url": "https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
+      "status": 451,
+      "content_type": "application/json",
+      "bytes": 224,
+      "body_head": "{   \"code\": 0,   \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact custom",
+      "seconds": 0.39,
+      "purpose": "Binance Spot (sperrt US-IPs)"
+    },
+    {
+      "domain": "api.exchange.coinbase.com",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 186,
+      "body_head": "{\"ask\":\"75351.21\",\"bid\":\"75351.2\",\"volume\":\"12985.59111257\",\"trade_id\":1116389161,\"price\":\"75351.2\",\"size\":\"0.00030821\",\"time\":\"2026-11-06T15:33:40.936785870Z\",",
+      "seconds": 0.42,
+      "purpose": "Coinbase Spot"
+    },
+    {
+      "domain": "api.kraken.com",
+      "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 311,
+      "body_head": "{\"error\":[],\"result\":{\"XXBTZUSD\":{\"a\":[\"75363.10000\",\"2\",\"2.000\"],\"b\":[\"75363.00000\",\"1\",\"1.000\"],\"c\":[\"75363.10000\",\"0.01863822\"],\"v\":[\"1760.58859739\",\"4421.85",
+      "seconds": 0.43,
+      "purpose": "Kraken Spot"
+    },
+    {
+      "domain": "www.deribit.com",
+      "url": "https://www.deribit.com/api/v2/public/get_index_price?index_name=btc_usd",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 165,
+      "body_head": "{\"jsonrpc\":\"2.0\",\"result\":{\"estimated_delivery_price\":75362.65,\"index_price\":75362.65},\"usIn\":1793979222470732,\"usOut\":1793979222471088,\"usDiff\":356,\"testnet\":f",
+      "seconds": 0.41,
+      "purpose": "Deribit Index"
+    },
+    {
+      "domain": "api.elections.kalshi.com",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=1",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 2961,
+      "body_head": "{\"cursor\":\"CgwIyua31wYQgPy9xwISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNlJBWEMzVVlJUTU1RkJKNFotMjVIWjJXN0pD\",\"markets\":[{\"can_close_early\":true,\"close_time\":\"2026-11-09",
+      "seconds": 0.34,
+      "purpose": "Kalshi Märkte"
+    },
+    {
+      "domain": "cdn.cboe.com",
+      "url": "https://cdn.cboe.com/api/global/delayed_quotes/options/IBIT.json",
+      "status": null,
+      "error": "ProxyError (Egress-Block?): HTTPSConnectionPool(host='cdn-api.cboe.com', port=443): Max retries exceeded with url: /api/global/delayed_quotes/options/IBIT.json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+      "seconds": 0.71,
+      "purpose": "CBOE Optionen (15 min verzögert)"
+    },
+    {
+      "domain": "api.nasdaq.com",
+      "url": "https://api.nasdaq.com/api/quote/IBIT/info?assetclass=etf",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 643,
+      "body_head": "{\"data\":{\"symbol\":\"IBIT\",\"companyName\":\"iShares Bitcoin Trust ETF\",\"stockType\":null,\"exchange\":\"NASDAQ-GM\",\"isNasdaqListed\":false,\"isNasdaq100\":false,\"isHeld\":f",
+      "seconds": 2.46,
+      "purpose": "Nasdaq Kurs"
+    }
+  ]
+}
