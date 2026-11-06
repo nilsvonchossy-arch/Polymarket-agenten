@@ -1,0 +1,68 @@
+{
+  "first_point": "2025-10-30",
+  "last_point": "2026-11-06",
+  "lifetime_economic_pnl": 865309.54,
+  "lifetime_volume_usdc": 71404827.5,
+  "lifetime_trade_count": 12921918,
+  "main_run": {
+    "start": "2025-10-30",
+    "end": "2026-02-21",
+    "trading_days": 115
+  },
+  "n_runs": 1,
+  "full_days": 113,
+  "green_days": 113,
+  "longest_green_streak": {
+    "len": 111,
+    "from": "2025-10-31",
+    "to": "2026-02-18",
+    "worst": 2467.283473999996
+  },
+  "streak_cut_at": "2026-02-18",
+  "sharpe_annualised": 43.0,
+  "per_dollar_by_month_pct": {
+    "2025-10": 2.07,
+    "2025-11": 1.89,
+    "2025-12": 1.61,
+    "2026-01": 1.05,
+    "2026-02": 0.78,
+    "2026-03": null,
+    "2026-04": null,
+    "2026-05": null,
+    "2026-06": null,
+    "2026-07": null,
+    "2026-08": null,
+    "2026-09": null,
+    "2026-10": null,
+    "2026-11": null
+  },
+  "last_trading_days": [
+    {
+      "day": "2026-02-16",
+      "pnl": 12449.57
+    },
+    {
+      "day": "2026-02-17",
+      "pnl": 10816.8
+    },
+    {
+      "day": "2026-02-18",
+      "pnl": 5226.55
+    },
+    {
+      "day": "2026-02-19",
+      "pnl": 1665.77
+    },
+    {
+      "day": "2026-02-20",
+      "pnl": 170.79
+    },
+    {
+      "day": "2026-02-21",
+      "pnl": -21.51
+    }
+  ],
+  "wallet": "0x6031b6eed1c97e853c6e0f03ad3ce3529351f96d",
+  "fetched": "2026-11-06",
+  "source": "https://data-api.polymarket.com/v2/user-pnl"
+}
